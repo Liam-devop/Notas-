@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio | Mi Sitio{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Sitio base profesional</span>
+      <h1>Tu web estática con Flask, lista para GitHub y Vercel</h1>
+      <p>
+        Esta plantilla está pensada para arrancar rápido: diseño limpio,
+        estructura ordenada y páginas básicas listas para personalizar.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/about">Explorar</a>
+        <a class="btn btn-secondary" href="/contact">Contactar</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="card-glow"></div>
+      <h2>Incluye</h2>
+      <ul>
+        <li>Flask configurado</li>
+        <li>Templates reutilizables</li>
+        <li>CSS moderno responsive</li>
+        <li>Despliegue simple en Vercel</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Base sólida</span>
+      <h2>Lo esencial para comenzar bien</h2>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <h3>Estructura clara</h3>
+        <p>Carpetas separadas para templates, estilos y scripts.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Escalable</h3>
+        <p>Puedes crecer luego a formularios, blog, panel o base de datos.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Diseño limpio</h3>
+        <p>Una apariencia moderna que puedes adaptar a tu marca.</p>
+      </article>
+    </div>
+  </div>
+</section>
+{% endblock %}
